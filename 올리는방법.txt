@@ -1,0 +1,30 @@
+「주님 오심을 기다리며」 영언교회 대림절 묵상 앱 — 올리는 방법
+
+[준비] 컴퓨터(크롬 또는 엣지), GitHub 계정 로그인
+
+1. 새 저장소(방) 만들기
+   github.com 오른쪽 위 + → New repository
+   - Repository name: yeongeon   (영어 소문자, 기존 advent·king 과 다른 이름)
+   - Public 선택 (Private 이면 무료 계정에서 웹 공개가 안 됩니다)
+   - Create repository
+
+2. 파일 올리기
+   - 이 폴더(yeongeon) 안의 것들을 모두 선택(Ctrl+A)
+   - 새 저장소 화면의 "uploading an existing file" 누르기 → 끌어다 놓기
+   - fonts, icons, img 폴더가 함께 올라가야 합니다. (폴더 자체가 아니라 '안의 것들'을 올리세요)
+   - 맨 아래 초록색 Commit changes
+
+3. 웹사이트로 공개하기
+   Settings → (왼쪽) Pages → Branch: main, / (root) → Save
+   1~3분 뒤 새로고침하면 "Your site is live at ..." 이 뜹니다.
+
+4. 주소
+   https://(계정이름).github.io/yeongeon/
+   예) 장유중앙교회 계정이면 https://jangyu-church.github.io/yeongeon/
+
+5. 미리보기
+   주소 끝에 ?date=2026-12-25 를 붙이면 27일치를 모두 열어 볼 수 있습니다.
+   교인들에게는 ?date 없는 주소를 보내세요.
+
+6. 글 고치기
+   어른용: cards.js / 어린이용: kids.js 를 GitHub에서 열고 연필(✎) 버튼 → 고치고 → Commit changes

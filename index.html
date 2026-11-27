@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko" data-font="normal">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>주님 오심을 기다리며 · 대림절 묵상</title>
+  <meta name="description" content="대림절 27일, 매일 한 칸씩 여는 대림절 묵상. 성경 속 한 사람을 만나고, 작은 실천과 짧은 기도를 드립니다.">
+  <meta name="theme-color" content="#0c2a21">
+  <meta property="og:title" content="주님 오심을 기다리며 · 영언교회 대림절 묵상">
+  <meta property="og:description" content="매일 한 칸씩, 성경 속 한 사람을 만나요.">
+  <meta property="og:image" content="icons/icon-512.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="대림절 묵상">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="preload" href="fonts/nanum-brush-title.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=11">
+</head>
+<body>
+  <header class="top">
+    <div class="top-in">
+      <button type="button" id="backBtn" class="back" hidden>← 목록</button>
+      <span id="brand" class="brand serif"><svg class="jc-logo" viewBox="300 180 1370 1372" aria-hidden="true"> <defs><clipPath id="jcClip"><circle cx="985" cy="866" r="673"/></clipPath></defs> <g clip-path="url(#jcClip)"> <rect x="300" y="180" width="1370" height="1372" fill="#00a1e9"/> <rect x="300" y="807" width="753" height="900" fill="#fff"/> <path fill="#920883" d="M200 876H906L513 1345 400 1480H200ZM1053 807V912L985 994V1700H300L430 1550Z"/> </g> </svg><span>영언교회</span></span>
+      <div class="mode" role="group" aria-label="묵상 고르기">
+        <button type="button" data-mode="adult">어른</button>
+        <button type="button" data-mode="kids">어린이</button>
+      </div>
+      <div class="font" role="group" aria-label="글씨 크기">
+        <span class="font-label">글씨</span>
+        <button type="button" data-font="normal" aria-label="글씨 보통"><span style="font-size:13px">가</span></button>
+        <button type="button" data-font="large" aria-label="글씨 크게"><span style="font-size:16px">가</span></button>
+        <button type="button" data-font="xlarge" aria-label="글씨 아주 크게"><span style="font-size:20px">가</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="home"></main>
+  <main id="card" hidden></main>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript><p style="padding:24px;color:#fff">이 앱은 자바스크립트를 켜야 볼 수 있습니다.</p></noscript>
+
+  <script src="cards.js?v=10"></script>
+  <script src="kids.js?v=10"></script>
+  <script src="app.js?v=10"></script>
+</body>
+</html>
